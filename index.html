@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Travel map</title>
+  <!-- Added to the Home Screen it runs full screen, with the map drawn under the status bar. -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Travels">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=a783710282">
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
+  <link rel="stylesheet" href="styles.css?v=296139999d">
+</head>
+<body>
+  <div id="app">
+    <main id="map" aria-label="Map"></main>
+
+    <!-- Pause-menu style top bar: clock, section tabs (Q / E switch between them) -->
+    <header class="topbar">
+      <span class="clock" id="clock" aria-label="Local time"></span>
+      <nav class="tabs" aria-label="Sections">
+        <kbd class="bumper" aria-hidden="true">Q</kbd>
+        <a class="tab" href="#/" data-tab="trips" id="site-title">Where I've been</a>
+        <a class="tab" href="#/map" data-tab="map">Map</a>
+        <a class="tab" href="#/progress" data-tab="progress">Progress</a>
+        <a class="tab" href="#/photos" data-tab="photos" data-admin>Photos</a>
+        <kbd class="bumper" aria-hidden="true">E</kbd>
+      </nav>
+    </header>
+
+    <!-- Money-style totals, top right -->
+    <div class="totals" aria-label="Totals">
+      <div class="money"><span id="total-km">0 km</span><i class="coin km" title="Distance travelled"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 15.5v-2l-8-5V3.8a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5v5.2l-2 1.5V21l3.5-1 3.5 1v-1.3l-2-1.5V13z"/></svg></i></div>
+      <div class="money"><span id="total-photos">0</span><i class="coin photos" title="Photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 4 7.2 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.2L15 4zm3 4.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9m0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></svg></i></div>
+    </div>
+
+    <!-- Icon rail, like the map filter column -->
+    <nav class="rail" aria-label="Map tools">
+      <button type="button" data-rail="recenter" title="Recenter (R)" aria-label="Recenter the map"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 21l8-4 8 4z"/></svg></button>
+      <button type="button" data-rail="trips" title="Trips" aria-label="Trips"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5c2.7-1 5.7-1 8 .6V20c-2.3-1.6-5.3-1.6-8-.6zm10 .6c2.3-1.6 5.3-1.6 8-.6v14.4c-2.7-1-5.7-1-8 .6z"/></svg></button>
+      <button type="button" data-rail="map" title="Map only (M)" aria-label="Map only"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 3 3 5.5v15.5l6-2.5 6 2.5 6-2.5V3l-6 2.5zm1 2.3 4 1.7v12.7l-4-1.7z"/></svg></button>
+      <button type="button" data-rail="progress" title="Progress" aria-label="Progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h4v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 7.6 13 5 5 0 0 1 3 8V5h4zm-2 4v1a3 3 0 0 0 2 2.8V7zm12 0v3.8A3 3 0 0 0 19 8V7z"/></svg></button>
+      <button type="button" data-rail="photos" title="All photos" aria-label="All photos" data-admin><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg></button>
+      <button type="button" id="upload-btn" title="Add photos (A)" aria-label="Add photos" data-admin><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></button>
+      <button type="button" id="settings-btn" title="Settings" aria-label="Settings" data-admin><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.4 7.4 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.4 7.4 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7.4 7.4 0 0 0 1.7-1l2.4 1 2-3.4zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7"/></svg></button>
+    </nav>
+
+    <!-- The brief panel: trips, stops, photos -->
+    <aside id="panel" aria-label="Trips">
+      <button id="sheet-handle" class="sheet-handle" aria-label="Expand panel"></button>
+      <div id="view" class="view"></div>
+      <footer class="panel-foot">
+        <span id="mode-note" class="small"></span>
+        <button class="link-btn small" id="mode-btn" type="button">Sign in to edit</button>
+      </footer>
+    </aside>
+
+    <!-- Controller-style hints, bottom right (clickable, and keyboard shortcuts) -->
+    <div class="hints" id="hints" aria-label="Shortcuts"></div>
+    <div id="place-hint" class="place-hint" hidden></div>
+    <div id="title-card" class="title-card" hidden aria-hidden="true"></div>
+    <!-- Phones: the selected stop's mission card, at the top of the map -->
+    <div id="mission-card" class="mission-overlay" hidden></div>
+  </div>
+
+  <!-- Upload -->
+  <dialog id="upload-dlg" class="dlg">
+    <form method="dialog" class="dlg-body">
+      <h2>Add photos</h2>
+      <label id="drop" class="drop">
+        <input type="file" id="file-input" multiple accept="image/*,.heic,.heif">
+        <strong>Drop photos here or choose files</strong>
+        <span>Location and time are read from each photo. Photos without a location can be placed on the map afterwards.</span>
+      </label>
+      <div id="upload-progress" class="progress" hidden><div class="bar"></div></div>
+      <ul id="upload-results" class="results"></ul>
+      <div class="dlg-actions">
+        <button class="btn" value="close">Done</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Settings -->
+  <dialog id="settings-dlg" class="dlg">
+    <form id="settings-form" class="dlg-body">
+      <h2>Settings</h2>
+      <label class="field">Site title
+        <input name="site_title" maxlength="80">
+      </label>
+      <label class="field">Group photos into one stop when they're within
+        <span class="inline"><input name="stop_radius_km" type="number" step="0.1" min="0.05"> km of each other</span>
+      </label>
+      <label class="field">Start a new trip after a gap of
+        <span class="inline"><input name="trip_gap_hours" type="number" step="1" min="1"> hours with no photos</span>
+      </label>
+      <p class="muted small">Custom trip and stop names are kept as long as the first photo of that trip or stop stays the same.</p>
+      <div class="dlg-actions">
+        <button class="btn" type="button" value="cancel" id="settings-cancel">Cancel</button>
+        <button class="btn primary" type="submit">Save settings</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Password -->
+  <dialog id="pw-dlg" class="dlg">
+    <form id="pw-form" class="dlg-body">
+      <h2>Enter the site password</h2>
+      <p class="muted">Anyone can view the map. Adding and editing photos needs the site password.</p>
+      <label class="field">Password <input type="password" name="pw" autocomplete="current-password" required></label>
+      <p id="pw-error" class="error" hidden>That password didn't work.</p>
+      <div class="dlg-actions">
+        <button class="btn" type="button" id="pw-cancel">Cancel</button>
+        <button class="btn primary" type="submit">Unlock editing</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo">
+    <button class="lb-close icon-btn" id="lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <button class="lb-nav prev" id="lb-prev" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M15 4l-8 8 8 8"/></svg>
+    </button>
+    <figure class="lb-stage"><img id="lb-img" alt=""></figure>
+    <button class="lb-nav next" id="lb-next" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 4l8 8-8 8"/></svg>
+    </button>
+    <aside class="lb-info" id="lb-info"></aside>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script>window.TRAVEL_STATIC = true;</script>
+  <script src="vendor/leaflet/leaflet.js?v=85d455b452"></script>
+  <script src="vendor/maplibre/maplibre-gl.js?v=a9c9e2aa36"></script>
+  <script src="vendor/maplibre/leaflet-maplibre-gl.js?v=1e6cf8cb3e"></script>
+  <script src="map-style.js?v=a2bea8bea8"></script>
+  <script src="app.js?v=9428d63bae"></script>
+</body>
+</html>

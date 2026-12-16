@@ -1,0 +1,11 @@
+{
+ "geocoding": false,
+ "heif_supported": false,
+ "needs_password": false,
+ "routing": false,
+ "settings": {
+  "site_title": "Alex's Travels",
+  "stop_radius_km": 20.05,
+  "trip_gap_hours": 100.0
+ }
+}

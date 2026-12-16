@@ -1,0 +1,782 @@
+{
+ "trips": [
+  {
+   "countries": [
+    "Australia",
+    "New Zealand",
+    "Malaysia"
+   ],
+   "custom_title": true,
+   "distance_km": 16825.2,
+   "end": "2026-09-09T20:19:51",
+   "id": "t-9477b116d785",
+   "notes": "",
+   "photo_count": 136,
+   "start": "2026-07-18T12:04:18",
+   "stops": [
+    {
+     "country": "Australia",
+     "cover_id": "9477b116d785",
+     "custom_title": false,
+     "end": "2026-07-20T20:18:48",
+     "id": "s-9477b116d785",
+     "lat": -33.8547191125,
+     "lon": 151.2336902875,
+     "notes": "",
+     "photo_ids": [
+      "9477b116d785",
+      "8e6a744fcbf6",
+      "69ae9913a50b",
+      "76031e0d57c9",
+      "17bc7f071908",
+      "02781b248855",
+      "7f79d93761ff",
+      "7bce027e10ea"
+     ],
+     "place": "Sydney",
+     "start": "2026-07-18T12:04:18",
+     "title": "Sydney"
+    },
+    {
+     "country": "Australia",
+     "cover_id": "4a2050ea939c",
+     "custom_title": true,
+     "end": "2026-07-21T17:16:39",
+     "id": "s-4a2050ea939c",
+     "lat": -33.70395556666667,
+     "lon": 150.31678796666665,
+     "notes": "",
+     "photo_ids": [
+      "4a2050ea939c",
+      "b0f1d3b3a9e3",
+      "cddecfb1564b"
+     ],
+     "place": "New South Wales",
+     "route": "pzqmE_i`z[muAfZqWfjAbsGrlAyd@phC|KndAfx@xh@sWpyAnUdaB{uCluL_iDtfHv@ttB_~@tgBgcAtrHsoC`c_@[dhMwdDdpGlN`l@ju@rNc^vd@JffB}eBbQ}k@vq@mhB`GqKn~@un@dAgbAhfAcZzgAdOhoAev@lnAfSlu@`jBh`B|]lpCfrBvfBmL|wAw|AflCx{@voIurBbgBwGtgDnXfs@cq@vcC",
+     "route_km": 108.3,
+     "start": "2026-07-21T11:24:00",
+     "title": "Blue Mountains"
+    },
+    {
+     "country": "Australia",
+     "cover_id": "04e0ebdb14bc",
+     "custom_title": false,
+     "end": "2026-07-22T17:01:00",
+     "id": "s-04e0ebdb14bc",
+     "lat": -33.85375567689769,
+     "lon": 151.20978713035583,
+     "notes": "",
+     "photo_ids": [
+      "04e0ebdb14bc",
+      "0573652fdb48",
+      "1939b32d91e2"
+     ],
+     "place": "Sydney",
+     "route": "nzulEuvmt[lp@scCiXqs@rGsgDnrBogBu{@eoIp|A}kCvLcwA_rBigBw]mpCqjBs`BaScv@ru@ylAyNipAnZ_iA`bA}eAxn@eAfKi~@jhBkGnl@}q@`dBcN\\ghBj^sd@mv@eO}Muk@bdDorG~@goMboCix^hcAssHp~@kjBuAirBviDyhHztC}sLgUqaB~VgrAuw@}n@wKobA~b@gdCayCefAwz@zMjyAfA",
+     "route_km": 105.7,
+     "start": "2026-07-22T17:01:00",
+     "title": "Sydney"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "7e9e81dbdc0e",
+     "custom_title": true,
+     "end": "2026-07-24T11:39:13",
+     "id": "s-7e9e81dbdc0e",
+     "lat": -36.054472925,
+     "lon": 174.42584235,
+     "notes": "See some pictures of our van!",
+     "photo_ids": [
+      "7e9e81dbdc0e",
+      "b386600aa734",
+      "aa99d76e20ba",
+      "31f44092d5d2"
+     ],
+     "place": "Whangārei District",
+     "start": "2026-07-24T11:36:58",
+     "title": "Whangerei"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "6ce9fe2ce55f",
+     "custom_title": true,
+     "end": "2026-07-26T11:31:00",
+     "id": "s-6ce9fe2ce55f",
+     "lat": -36.8272361,
+     "lon": 175.7886667,
+     "notes": "Here's a walk we went on, stopping off at Cathedral Cove",
+     "photo_ids": [
+      "6ce9fe2ce55f",
+      "57aba974cbfb"
+     ],
+     "place": "Thames-Coromandel District",
+     "route": "|{`{Ekorg`@bmBfl@t{AenAtgHvGrcN{oErBobBhcBi`ArU_{BvhGoWv{JspFbxAogChSe{Cj{EmsGrhBpqAbnKc\\paFetElfEmmAp}LbaC~_G_PnbFooF|cJoxBbyIa{F~tFdxBzyKavLluBszErfFmbBbsJk`HtdCqFviWohMpkDdDjaF{fEinBijK~z@gyJbuCskFhu@ssLjnEquL_eBseF{fE}iEa|BolNlCa{FytDwwLqgCefCqoAw_C~CodCwhAew@bhAyjGyfAswGmdJyfHgbBdCw}CyyGqmBgJabCgzB_rD`n@w_L|rLqqC}u@eyB{|CucFbbD",
+     "route_km": 284.2,
+     "start": "2026-07-26T10:52:21",
+     "title": "Coromandel"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "6661328f1940",
+     "custom_title": true,
+     "end": "2026-07-27T12:25:26",
+     "id": "s-6661328f1940",
+     "lat": -38.0372757,
+     "lon": 175.83247360000001,
+     "notes": "Some incredibly blue water",
+     "photo_ids": [
+      "6661328f1940",
+      "51603017a894",
+      "3373f6acab24",
+      "2709863f604a"
+     ],
+     "place": "South Waikato District",
+     "route": "r{x_Fsa{o`@tcFcbDdyBz|CpqC|u@`u@wlBnoD_tAvjGyjHlpIroCd~ChzGlcBgBtaJtaHpiAv|GchAxjGvhAdw@_DndCpoAv_CpgCdfCvMb}BxxA~UvjNslFfyBw_ChuVw{@bcBshAs^eeA|jDubAznG{pGjuEkvA~tFugInpJaqDhvBw}B~mEaw@`fFq~EvoHr}@hfEis@faAwpAriEdP~~Ca~CzzBtzBz^pmCpbDrnB~wJarAr\\r`ClfCnt@x_ByaDf]bx@",
+     "route_km": 184.7,
+     "start": "2026-07-27T11:50:27",
+     "title": "Putaruru Blue Spring"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "b437e4beccba",
+     "custom_title": true,
+     "end": "2026-07-28T11:24:31",
+     "id": "s-b437e4beccba",
+     "lat": -38.26338905272825,
+     "lon": 175.12009620666504,
+     "notes": "Here we abseiled into caves with a flowing river to see glow worms",
+     "photo_ids": [
+      "b437e4beccba",
+      "eb8a4899767e",
+      "013eabc5fa56",
+      "aa5cfbdacef2"
+     ],
+     "place": "Waitomo District",
+     "route": "fhdgF{hep`@oAcl@wZ_Kew@z~@PllAeh@nTjyBtjDleBb{@jQpj@zS~{Fga@hwAdgAnzE`j@|Dd_@~hBaHny@fk@jeAgVvf@n[`sAlr@hn@o_BxoBcoAliFlwAx_DvCtiD`e@h`Au[nbEs[jc@zH`zAm|@nsEsyBjrBnIfxBkbAreDxfF|f@biDqaApz@d^~gApxBzzAz^fg@p}Ap_B~mAyEtrCjcBlcCho@daFdqB`kAfxHtwBqVfxBzjBvpCoOzrB",
+     "route_km": 96.2,
+     "start": "2026-07-28T09:34:28",
+     "title": "Waitomo Caves"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "269aaf9b385d",
+     "custom_title": false,
+     "end": "2026-07-29T19:39:28",
+     "id": "s-c7b8a1f4d09c",
+     "lat": -38.1631989,
+     "lon": 176.25706444,
+     "notes": "We stopped off at Waiotapu Thermal Wonderland for a night light show, as well as the red-wood forest",
+     "photo_ids": [
+      "c7b8a1f4d09c",
+      "71ec6b1fbd9f",
+      "d1012ca30ed6",
+      "5864ca0c6584",
+      "269aaf9b385d"
+     ],
+     "place": "Rotorua",
+     "route": "zhphFybzk`@nO{rB{jBwpCrTkuBohLsfEio@eaFkcBmcCxEurCq_B_nAgg@q}A{zA{^_hAqxBqz@e^ciDpaAyfF}f@jbAseDoIgxBryBkrBl|@osE{HazAr[kc@t[obEae@i`AwCuiDmwAy_DboAmiFl_BaqBkr@am@o[asAfVwf@gk@keA`Hoy@e_@_iBaj@}DegAozEha@ayAg^_tGomB}lAksC_qEskBgMg^m`Cj{@o_DeKmzCfj@onDxuCgpHxs@{lNbfDeuHbi@udC{EgjC~_@w_BwQ{~AdwAgiBtLcgCnbLyhD?{lAfi@wM",
+     "route_km": 142.2,
+     "start": "2026-07-29T13:45:39",
+     "title": "Rotorua"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "0e243df5419d",
+     "custom_title": false,
+     "end": "2026-07-30T12:02:51",
+     "id": "s-0e243df5419d",
+     "lat": -38.35706714684949,
+     "lon": 176.37101686014825,
+     "notes": "",
+     "photo_ids": [
+      "0e243df5419d",
+      "a0d464263461",
+      "60f6b83916d2",
+      "f56a25e9627b"
+     ],
+     "place": "Rotorua",
+     "route": "rv|gFi`xr`@iTs@?lOb^li@hm@rGlz@k_@ds@}r@r_Bb@th@uTdh@cpB`~@cfB~_Ak]d~@a_BnwAiY~X{|@`lAew@pLid@pjAyy@vbBudCjeA`Z|i@qNpkAibCxTfFv}@pnCzQtF",
+     "route_km": 30.6,
+     "start": "2026-07-30T09:50:00",
+     "title": "Rotorua"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "c67d9ce618a9",
+     "custom_title": true,
+     "end": "2026-07-30T14:22:01",
+     "id": "s-c67d9ce618a9",
+     "lat": -38.6719333,
+     "lon": 176.0702972,
+     "notes": "Pictures of our van on the way through Taupo!",
+     "photo_ids": [
+      "c67d9ce618a9",
+      "6a664d14ad3b"
+     ],
+     "place": "Taupō District",
+     "route": "zrbiFomns`@mfBo}CmcArzBar@fVvcGjaB||HbiF~wDhc@|zAaQfiBhlAxt@tpAd}Aia@tbAnU`oEfiFlfB``A|oAboDjXlqG|~AnzBfc@ntDprAfYp{An~DzrCpRziCrcB",
+     "route_km": 59.3,
+     "start": "2026-07-30T14:21:59",
+     "title": "Taupō"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "698c47200fa2",
+     "custom_title": false,
+     "end": "2026-08-01T11:25:34",
+     "id": "s-698c47200fa2",
+     "lat": -39.14086805,
+     "lon": 175.61277775000002,
+     "notes": "We weren't allowed to do the full crossing due to the weather (Crampons and ice axes needed!), but did the first 10k",
+     "photo_ids": [
+      "698c47200fa2",
+      "6c981a24ca3f"
+     ],
+     "place": "Tongariro Alpine Crossing",
+     "route": "jb`kFkvsq`@~tAd@zEw^x^nIvcBi}A|kDlhBhhMqn@tvGleDiEheDjXvqAlnB`cAfnAplHpnBtxAfj@~~FrwAzlAhuBzvEjsEpuCfkBljCoyA`}CpJrm@fdAj@}YrfA`N|d@~}DftDu[`eAfKp`B{p@lsBrPjeCdeBt|Bp{BjmHphBtzCvbK`oGbbAqjFiR{aAdh@gfA",
+     "route_km": 94.7,
+     "start": "2026-08-01T10:37:54",
+     "title": "Tongariro Alpine Crossing"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "fd32fd839c61",
+     "custom_title": true,
+     "end": "2026-08-02T07:53:59",
+     "id": "s-fd32fd839c61",
+     "lat": -39.21948666,
+     "lon": 174.08183,
+     "notes": "We climbed up to Pouakai Tarn. We hoped to get the mirror reflection shot in the lake, but it was too windy. Stargazing here was incredible",
+     "photo_ids": [
+      "fd32fd839c61",
+      "da77d3eac98c",
+      "7ac6703b89e0",
+      "1c55d34788d7",
+      "246cffc1467b"
+     ],
+     "place": "New Plymouth",
+     "route": "to|mF{ftn`@grA~tJb~GplIpj@hkEgp@rmE{iGhWsgD`yB}lDqM}vA|~@_`B_mA}iOr^ogDloEk_Ghb@_jBvdF|@j{Chv@`tDngEzUiZr~AdpAxr@cIpkApxAvhBu_CxuXkhA`bBldCfiE_JvbColDx`G`}Eb~@~|Aai@dy@bnAvg@dlHdwAfwCur@hdFryAv\\f\\m{@bqClhDzqD}\\deA~lB`}@__A|uGvoIxqDfLzJ~vCvzAjeA}OlkDn{AdcAufAbvD`yCb|BxjC{G`fFlhGr`GjpB{_@|yCzdAfbBeXjqAfbAxv@sM`dBdhCjhDnn@|xGtoAvvAcBlsBkmCn}BrWbkCwl@rOydCjiLkwXpcJk]d}Hy}AjnD~zExd@xrEtuE",
+     "route_km": 247.8,
+     "start": "2026-08-01T17:24:17",
+     "title": "Mt Taranaki"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "30c3b08d583e",
+     "custom_title": false,
+     "end": "2026-08-02T16:43:11",
+     "id": "s-30c3b08d583e",
+     "lat": -41.2873806,
+     "lon": 174.7793889,
+     "notes": "While we were in Wellington it snowed - for the first time in 15 years",
+     "photo_ids": [
+      "30c3b08d583e"
+     ],
+     "place": "Wellington",
+     "route": "tfhnFsope`@ynLo{Ft|BimNzig@mqPzdT{XpsFzuE`jK}[teCauA~`F}zPlqWqcRmmAqhBntDirQ{|@yyIleHilRdfAkcXjmGsfTbaOeuL`}EozRxgQktOllHazUfmM}nFxcCeiEvxXd}QtdXnzG`qObhBrvGirExgUx|OnvBngGr``@dha@vnd@fxKfiH`bHfXvoGlsPxtCx{Fn|E",
+     "route_km": 350.5,
+     "start": "2026-08-02T16:43:11",
+     "title": "Wellington"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "083d9f9e98d0",
+     "custom_title": true,
+     "end": "2026-08-06T11:41:32",
+     "id": "s-083d9f9e98d0",
+     "lat": -41.0331903,
+     "lon": 172.8622125,
+     "notes": "Here we did a via-ferrata, where you rent a harness and climb unsupervised along a wire!",
+     "photo_ids": [
+      "083d9f9e98d0",
+      "6e2e073d3f9c"
+     ],
+     "place": "Tasman District",
+     "route": "h~~zFgqwi`@ap@eLz\\oa@gfAwdJxj@meAroHvQfoHx}Bfx@j_BfUfcTwhBtrNix^|c|@zr@xeEr}BnxDvj@ljP_oCzmBfjCpxSzyGj|Fc{Cjc@tz@vrDed@zmDvdC~vFnMjkKib@`eE}sBxkBhqBnhAe|AhfDfcBvsGxSxyDaw@bsDrxAjpC`]n|G_sE|NsqHiuAilD~fEiuCkk@gq@|fEbuLnhQ`Et`FcwBvi@oi@d_Fdd@hxBxyF`|CnlBzvE{Xnp@h|Er~Cb[ryBbpDbfC`_@pdCauDxgEtu@`wAyaFvvKyuCoNqrCdsCmuH|MiyFnlFmzHiTyIl`EmiDmWq{ChiGco@eJqp@xpCcVxsEbmArcAzF`yA",
+     "route_km": 280.9,
+     "start": "2026-08-06T11:30:33",
+     "title": "Takaka Hill"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "fbed5eca8a52",
+     "custom_title": false,
+     "end": "2026-08-10T10:55:00",
+     "id": "s-fbed5eca8a52",
+     "lat": -43.463853516490055,
+     "lon": 170.18861898742676,
+     "notes": "We went on a heli-hike up the Franz Joseph Glacier (one of three glaciers in the world that are bordering rainforest). We also went up 'Alex Knob' (a right of passage for me!)",
+     "photo_ids": [
+      "fbed5eca8a52",
+      "297a66186b5b",
+      "6e478e7a4f35",
+      "47c96dede9cc",
+      "36cd287ba34e"
+     ],
+     "place": "Franz Josef Glacier",
+     "route": "ncmyFg_a~_@cuAs~CxgAudJzkEg~FfmExYfqS|eQnaDzdMjaDoz@xaE~mCboI{wBpwAr}AjiMehFr~IpkG~{Jz_@btMfsFfwC`oQnkLjeO{_DpoZfxTzyMfRf{G_cEtfOjvArgF}aB`]~u@dxIhzFjtIoW~hEoeDhiCnhM~iHoA|aGv{BraEjzVfhAdnIdeJlfLmxCtbErjTpnXttM~dDr~O`yDdiBfyInaYflC`|ArbEruWaTnyNtfTxzM~iB}g@bj@vmDbl`@tgd@vhJjhGv`Ci{A~kF~{EzyC~cDjsAtdLvlMheGr\\bsHj|O`jI`pO{Qyc@fkUnjA~lIxjW~sImqCrnHfxChvGorDxvEcKl{Ehz_@p{M",
+     "route_km": 487.3,
+     "start": "2026-08-08T08:14:18",
+     "title": "Franz Josef Glacier"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "a84f0d2cab25",
+     "custom_title": false,
+     "end": "2026-08-10T12:50:09",
+     "id": "s-a84f0d2cab25",
+     "lat": -43.5920056,
+     "lon": 169.6098167,
+     "notes": "",
+     "photo_ids": [
+      "a84f0d2cab25"
+     ],
+     "place": "West Coast",
+     "route": "xd`hG_`sm_@__Aud@wHoTwa@tAst@_Y}S~G{Dh^g}@veAhIznEltBju@eEnZpc@xp@yRfr@dZyDy]de@plAgBno@fVrYxW~Qzq@hdAju@hIvZcLaGvKrc@oHdMnKvP|VyEwErRhp@lsAlp@jwCb`An^lXrc@nI~sAle@npAxjAhrAsg@blDiPvbE}SrnA~MjaCj[p[lvAp@rdA~Sf|Af}Dh|AbG`x@ziAjtAbx@z\\jw@y}@nrDqUhpCyCv_A~OpfCqLrpEpXzi@j}@bNhe@~x@}XdeAbRduBqCnx@tgAn{AdBh[",
+     "route_km": 70.8,
+     "start": "2026-08-10T12:50:09",
+     "title": "West Coast"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "78af15078365",
+     "custom_title": false,
+     "end": "2026-08-10T13:42:13",
+     "id": "s-78af15078365",
+     "lat": -43.7576861,
+     "lon": 169.1479944,
+     "notes": "",
+     "photo_ids": [
+      "78af15078365"
+     ],
+     "place": "Bruce Bay",
+     "route": "|aaiGe|ej_@dl@d_BtW`Vra@nHbz@cMnrBlQre@fg@b`BgIv~AxtD|dAlpAl_B`|DrfA~uAq^~oDxO`nAyTprBnSjiAreAfc@vFbj@vZpZfwA|aAl_@nAzb@piAhrAleApDle@`e@nq@sDvcBeWdd@yEpn@mkExjDsh@zuBqv@dwA|Avd@bh@zkAj_@l_@e_@v[gYn_Aql@jOxl@lcAxY~@sS~Xr@bYbb@hN~DfYrYyEU|eAxn@hwAta@hUj^dm@tm@nzB",
+     "route_km": 58.8,
+     "start": "2026-08-10T13:42:13",
+     "title": "Bruce Bay"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "0dcdcd9f29de",
+     "custom_title": false,
+     "end": "2026-08-10T14:58:39",
+     "id": "s-0dcdcd9f29de",
+     "lat": -44.0375972,
+     "lon": 169.3656611,
+     "notes": "",
+     "photo_ids": [
+      "0dcdcd9f29de"
+     ],
+     "place": "Thunder Creek Falls",
+     "route": "poajG{skg_@vVhBpdC`eCld@lDjO|~@pu@xaAbiCbsFxo@nGtk@p]jwAPpg@`vApj@iPlp@pb@jyAem@|U~AtpEwvFbJ_}A~b@ks@`c@i_Dj_@ygA|g@~Pho@a_@h{@y~A~OccCw@ixBpNorA_P{q@{p@cr@cGg[yi@cYg\\kh@at@kvBeHou@|RckBpvAmxBuRmvFxXmcAzu@}g@jh@omAuOu~ApRi{BvS{OhkAnhAhpAf|A|r@zbBhYcUj]lg@|WdhAvz@l^p\\aY",
+     "route_km": 67.0,
+     "start": "2026-08-10T14:58:39",
+     "title": "Thunder Creek Falls"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "438846f48251",
+     "custom_title": true,
+     "end": "2026-08-10T16:12:12",
+     "id": "s-438846f48251",
+     "lat": -44.4728292,
+     "lon": 169.22106945000002,
+     "notes": "",
+     "photo_ids": [
+      "438846f48251",
+      "442d43bc12c7"
+     ],
+     "place": "Queenstown-Lakes District",
+     "route": "l~wkGkhvh_@`M}tArf@qc@lm@vb@vpCsh@za@btAzmJbsG`zBhgF|OfsAjqBn|@~hA`{AbdHp_DvwDzhDhbFhQlpGlhDdcEcaBjxHdS~gBg{Cfy@yfEtu@ml@~~IgSjuAhe@wAx[yXgOg]zOxJrLu_CfCvy@j`AfaAyy@ikAtdGhPtfBorAoDkJoz@mn@gc@akA~Z}jAobB",
+     "route_km": 89.5,
+     "start": "2026-08-10T15:59:59",
+     "title": "Lake Hāwea"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "73341e3dc072",
+     "custom_title": true,
+     "end": "2026-08-11T07:59:30",
+     "id": "s-73341e3dc072",
+     "lat": -44.69436483333334,
+     "lon": 169.04913333333334,
+     "notes": "17 km, 1,295m elevation climb at 4am to get to the top of Roy's peak for a sunrise above the clouds!",
+     "photo_ids": [
+      "73341e3dc072",
+      "ba935112ec6c",
+      "ae209fa5afa2"
+     ],
+     "place": "Queenstown-Lakes District",
+     "route": "|zlnGazvg_@|jAnbBjn@c`@t[bDln@fc@jJnz@tk@nI~L{QxWzLjAmr@uRgs@nv@mlDy@uy@rUq\\sh@zOsW|h@}]}JgVaz@ff@lKxg@{F}OeNjXmArb@lMyJsLvT|@nGyQxXfOlAi`@djAjb@xaAtGphDoq@ph@cZn~@xh@n}@wWf`CfjAxkD|xCjY~tAvoBhn@lLpi@|bAhiAPls@aYb`BzH~bAla@leAnGhpBaRrm@o\\nSqi@bnAk{@`s@lDdJ",
+     "route_km": 52.3,
+     "start": "2026-08-11T07:11:11",
+     "title": "Roy's Peak"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "1a68b9476443",
+     "custom_title": true,
+     "end": "2026-08-12T13:06:30",
+     "id": "s-1a68b9476443",
+     "lat": -44.6695889,
+     "lon": 167.90401156666667,
+     "notes": "It was chucking it down with rain - meaning there were thousands of waterfalls",
+     "photo_ids": [
+      "1a68b9476443",
+      "c74102ea5574",
+      "89362ff66124",
+      "287172cfa06c",
+      "e8d5d56387ee",
+      "567d3e0c36be"
+     ],
+     "place": "Southland",
+     "route": "pauoGkc}f_@~cCcnDBqaD|h@uq@~rDeBb}Cv`Ff{LhyFloO`|O||H`yAh_DfyBdFjxDcxAhiAaa@hnEdu@`z@uNjoDzbBznCrf@jfH|vAxzCfwAiKrs@ouBvkEyo@djLk@zbP`eCjtJ_bDt}FrlChiLpcMztCm^ny@anDv|Db`AfvE`oDztCdkGqt@b|Kf`Drm@jcCjbGn}A`RroBjsCdtEvcCyfAbbFhoGnb`@f|AfhAykA|yFo|Pr|Syi@lfM_`C|aI|f@~|MgpCbuJyCfeGqoBj~@mnF_lAwaDvnAcdBlsHckAgVgnAmuCqgFh@unJmeEu~R{fE_i@ij@de@evD{|AutCyzFixBox@asG{vLw_HsqAwuB{iSq^ekFeeEsPeaCwtCwhDefJkdCi_B~r@`v@h|Eud@nnEk`AbsBi`FrnCec@xdFywCf_C_`EetDc`Dhh@gKnyG",
+     "route_km": 348.2,
+     "start": "2026-08-12T10:26:09",
+     "title": "Milford Sound"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "216a5ea4d409",
+     "custom_title": true,
+     "end": "2026-08-14T11:03:29",
+     "id": "s-216a5ea4d409",
+     "lat": -44.9264833,
+     "lon": 168.736575,
+     "notes": "1 Day of skiing!",
+     "photo_ids": [
+      "216a5ea4d409",
+      "685454f54051"
+     ],
+     "place": "Queenstown-Lakes District",
+     "route": "n|toGks{__@fKoyGb`Dih@~_EdtDxwCg_Cxb@edFt`FgoCj`AcsBtd@onEav@i|Eh_B_s@feJrcCtuCniDrPdaCdkFdeEziSp^lpAvtB|vLx_Hry@~sGxzFhxBz|AttCee@dvD~h@hj@t~RzfEtnJleEpgFi@fnAluCbkAfVbdBmsHvaDwnAlnF~kAdoBs}@dD_fGfpCcuJ}f@_}M~_C}aIxi@mfMtkQg_Ur|@iwEg|AghAooGqc`@~fAaaFetEwcCsoBksCo}AaRkcCkbGm_Dml@vq@qeLimCe}FyyEmsDkaE{`A{v@lmDysC|^kjLadMu}FslCktJ~aD{bPaeCejLj@wkExo@cs@~tBexAtM_bBsaGulF~oGtaBbkFmcCwj@_yDenF",
+     "route_km": 303.6,
+     "start": "2026-08-14T11:01:07",
+     "title": "Coronet Peak"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "4b728b8b7c13",
+     "custom_title": true,
+     "end": "2026-08-16T16:54:22",
+     "id": "s-4b728b8b7c13",
+     "lat": -44.698025,
+     "lon": 169.1279917,
+     "notes": "",
+     "photo_ids": [
+      "4b728b8b7c13"
+     ],
+     "place": "Queenstown-Lakes District",
+     "route": "vveqGqj{d_@fYj~@~QxPkCce@dQ~Sj`@|tAn_Afo@`\\|g@bj@qEhxAhq@fTqg@rYkPuCwi@sv@wiBGknA{Pc_@{_Aq}FcI_xCfGa~Bt^edCd~@TlC}Z`WmHwn@oj@hQeHcWwElLiDlOgm@iZ{jAf`@{qAjjAoj@xJeZgDst@fOElFan@iWurAmfAeTwl@gaAgk@gc@ugApLohBgjAcjC{ZiyBabBmf@ez@ijAuj@}g@kx@kj@gSoyAktCetBsoBgnAaR_aCw|@{pAugAcxCy_BwaBc{Du}@ue@chCoD}c@pFan@tm@",
+     "route_km": 74.4,
+     "start": "2026-08-16T16:54:22",
+     "title": "Wanaka"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "652de79d471c",
+     "custom_title": true,
+     "end": "2026-08-17T13:06:48",
+     "id": "s-652de79d471c",
+     "lat": -44.48056805,
+     "lon": 168.72663195,
+     "notes": "",
+     "photo_ids": [
+      "652de79d471c",
+      "540b34a172b8"
+     ],
+     "place": "Queenstown-Lakes District",
+     "route": "ddyoGg{gg_@nRf_BuTjqA}]zUsj@foAo`BxlA{n@dsAfGnfB|bArdBqBb|@gb@bi@NzbAo`@br@}]qLwX|Q}NzpDpQ``@wa@`b@wF|_A{}BlxAozAtO{m@hf@i]kFcsFt}Buj@`Lgi@mR}o@xSwbA`~@oaAgTwxAl}@{Wb{@iSz`Da[pa@sb@xqBma@df@lQrjBd^pFd|@ns@lc@xu@xDreBb\\z`AeC~a@",
+     "route_km": 51.1,
+     "start": "2026-08-17T12:46:38",
+     "title": "Rob Roy Glacier Track"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "04f11b6933e2",
+     "custom_title": true,
+     "end": "2026-08-19T11:58:52",
+     "id": "s-04f11b6933e2",
+     "lat": -43.699533800000005,
+     "lon": 170.10212963333333,
+     "notes": "One of our favourite hikes (probably because it was mostly flat!). Lots of very cool bridges and great view of Mt Cook",
+     "photo_ids": [
+      "04f11b6933e2",
+      "27e8456efd24",
+      "4e21b1ec3fdf",
+      "a758665f7396",
+      "326a800bf8ae",
+      "6aaac106b968"
+     ],
+     "place": "Mt Cook",
+     "route": "~itnGys|d_@w]ojEy_C{qBmQsjBhnCqyK~a[c_Klf@guHtw@kDdcAm_DqgA}iGblF{rHes@{yFvUmvCzjFufPia@kwC|_BqzIn`HehBxkEnXxzBglHkl@{dDspD_uCm_@mmCbz@k{DckN}`@}oDzg@gy@hoBuyBtf@gmKcdIywEmmPraAglDakCutA{SksDojEwsCwcE_jGv`Bm`G~Eu}Du~Eig]cgAs_@kbApqAypQsoD}jTe_UgqKau@}cEreB}nIo`Dwh]vNkvDrnBgjAskAejEvc@ihAdkB}nQm_CuqHdyD",
+     "route_km": 259.8,
+     "start": "2026-08-19T10:32:35",
+     "title": "Hooker Valley"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "ffc16a8bb633",
+     "custom_title": true,
+     "end": "2026-08-19T17:57:19",
+     "id": "s-ffc16a8bb633",
+     "lat": -44.08905466666667,
+     "lon": 170.1356102,
+     "notes": "Great spot for a sunset BBQ",
+     "photo_ids": [
+      "ffc16a8bb633",
+      "34189d78da3a",
+      "7d1e87d6d5b4"
+     ],
+     "place": "Mt Cook",
+     "route": "rsyiGmkdm_@`jEktCvgB_d@x~AuAhqFpyA~rEsGtg@jp@bdAiiBnoCjMbu@{s@frApkAzr@kiApaCed@bxMbPjiBsb@tsH}E",
+     "route_km": 44.9,
+     "start": "2026-08-19T17:26:56",
+     "title": "Peter's Lookout"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "f15356dcf9f6",
+     "custom_title": true,
+     "end": "2026-08-20T12:20:48",
+     "id": "s-f15356dcf9f6",
+     "lat": -43.7128574,
+     "lon": 170.07644166666668,
+     "notes": "2,200 steps, only 550m of elevation but steep and relentless. Nicknamed 'stairway to heaven'",
+     "photo_ids": [
+      "f15356dcf9f6",
+      "5f88480430da",
+      "97e9cebc4fbc"
+     ],
+     "place": "Mt Cook",
+     "route": "zcblGmrlm_@usH|EkiBrb@cxMcPqaCdd@{r@jiAgrAqkAcu@zs@ooCkMycAhiB_h@kp@_sErGiqFqyAy~AtAicDniAopChzB",
+     "route_km": 45.1,
+     "start": "2026-08-20T10:38:01",
+     "title": "Sealy Tarns"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "8468ae418e07",
+     "custom_title": true,
+     "end": "2026-08-20T20:30:12",
+     "id": "s-8468ae418e07",
+     "lat": -43.9899125,
+     "lon": 170.4692382,
+     "notes": "We did a Dark Sky Project stargazing tour at the observatory. it is a gold-tier dark sky - one of the highest rated environments in the world.",
+     "photo_ids": [
+      "8468ae418e07",
+      "09a8dd2a5f85",
+      "970b814453c4",
+      "f607f599291e"
+     ],
+     "place": "Mt John Observatory",
+     "route": "rqyiG_`dm_@npCizBldDsiAt}AqAdpFjyAbtEmGvf@jp@fiAekBtiCpOn_Ait@fjArkAbr@iiAfcCid@pdB`WdcZyf@zeCfc@vuCvtBhq@nFrkCg`@hn@ml@`[wkCer@_rAuf@_DwHqyAjt@uvBc{A{dCdcEsfFbWqyAsoCupIgfAuzAq}EefBqmEe^q}Az\\ocHiqEuwAwnBkxBme@{m@ubAxa@s{Isd@dlAkf@u}@",
+     "route_km": 107.7,
+     "start": "2026-08-20T19:04:46",
+     "title": "Mt John Observatory"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "0ff658746443",
+     "custom_title": false,
+     "end": "2026-08-24T14:08:27",
+     "id": "s-0ff658746443",
+     "lat": -42.43557508268038,
+     "lon": 173.65895538648275,
+     "notes": "here we took a boat and plane trip to go whale spotting!",
+     "photo_ids": [
+      "0ff658746443",
+      "b2cbeaa6eb78",
+      "58c9869f0628",
+      "20a247e23906",
+      "b829c4b52293",
+      "f5c4e2a5457d"
+     ],
+     "place": "Kaikōura",
+     "route": "x|nkGieno_@dz@do@jlA_iFrfIqWncEc}Jaj@syOk_Iw|Ewv@urDjjLq|T}nAolFcgFeeExqM_oZa~@eac@d{CsmMw~F_tCcxDkpHk_Jm}b@qp`@_dx@ykMqp`@sxK{xL{k\\ekmA}rGoiCln@u|CegFizBqgHcgPi|SeuBq}VgsN}iK`cB_fOiaF_{Kq_Z}iIcga@syEesByuDszTq`GanGkyJkyCalDtgA{mR_cJ_kFs`Q_iJawD{dDeyIcmPi|PaeBsmMjyAk~A",
+     "route_km": 403.0,
+     "start": "2026-08-23T16:15:43",
+     "title": "Kaikōura"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "a91d259fae4d",
+     "custom_title": false,
+     "end": "2026-08-25T13:10:51",
+     "id": "s-a91d259fae4d",
+     "lat": -43.80803055,
+     "lon": 173.0016861,
+     "notes": "",
+     "photo_ids": [
+      "a91d259fae4d",
+      "6ee4c6ef293f"
+     ],
+     "place": "Akaroa",
+     "route": "lj}aGcfac`@kyAj~A`eBrmMbmPh|PzdDdyI~hJ`wD~jFr`QzmR~bJ`lDugAjyJjyCt_GvlGjwDn}TzwClYnvC|jHdtF~tZzhGpoKziCxdMxwEhyCtbJvrA~zIgfBp}VfsNfoLn~CjiFsq@xlHfrPhqLhnEhoJ{l@bRagDtdLzy@pfF_~AtyBkhHtvCcf@ltJcqNonKmtVhh@{_FcsBg_G~oCyqKprFou@r_@csD",
+     "route_km": 264.9,
+     "start": "2026-08-25T11:52:18",
+     "title": "Akaroa"
+    },
+    {
+     "country": "New Zealand",
+     "cover_id": "c5af7bbed852",
+     "custom_title": false,
+     "end": "2026-08-26T07:46:04",
+     "id": "s-c5af7bbed852",
+     "lat": -43.6610194,
+     "lon": 172.6246944,
+     "notes": "",
+     "photo_ids": [
+      "c5af7bbed852"
+     ],
+     "place": "Cooper's Knob",
+     "route": "~~jjGmx{~_@e`@ntBPr}@otAcKqv@vNgg@z`Auk@a\\qP`MkK`tAye@hJmWhcAtJbnAoNbV`N`t@eg@dK{\\f^qIjf@`\\lrAqGda@xl@x{Axp@xl@gYfVu\\zuA~_@j}@}HxRtGrGcP|Vlt@~p@rTblA~X`h@fl@`\\~N|f@d{@bdAnQjvAnf@|~@vDbq@raAh`Bhm@dxCqW~a@gbBh[gUxp@rP~aB}_@sAqVn]qdAvXjI`gAen@nOw}@hnAeQr}@gaApt@ghAqSuT~Sut@oE{{Amq@e]vA_^u`@eb@gzAu}@bIdF|WgT`v@}p@wFaw@~P",
+     "route_km": 62.8,
+     "start": "2026-08-26T07:46:04",
+     "title": "Cooper's Knob"
+    },
+    {
+     "country": "Malaysia",
+     "cover_id": "c42f102c20ad",
+     "custom_title": true,
+     "end": "2026-08-28T19:53:58",
+     "id": "s-c42f102c20ad",
+     "lat": 3.18464666,
+     "lon": 101.70172168,
+     "notes": "Batu caves, Petronas towers, and the infinity pool at our (stupidly cheap) airbnb!",
+     "photo_ids": [
+      "c42f102c20ad",
+      "c347d197ccc8",
+      "eb881e3d246a",
+      "757d0dc3c9a0",
+      "3ca75bcb7dbe"
+     ],
+     "place": "Selayang Municipal Council",
+     "start": "2026-08-28T11:16:14",
+     "title": "Kuala Lumpur"
+    },
+    {
+     "country": "Malaysia",
+     "cover_id": "6eba3bd7f677",
+     "custom_title": false,
+     "end": "2026-08-30T18:31:56",
+     "id": "s-6eba3bd7f677",
+     "lat": 4.5640213,
+     "lon": 101.12403610000001,
+     "notes": "",
+     "photo_ids": [
+      "6eba3bd7f677",
+      "bcac7e173def",
+      "192ac0ca5f88"
+     ],
+     "place": "Ipoh",
+     "route": "w~lRirvkRsn@pwDbhBliBib@b_Jq|@|_BukCxFccI|`EghBo_@}xCneA_fBoyAszChi@i}Dmo@uzCz{AklC_VwiUp~DcsIpCqwGsiBixKjxIs`VxmHofCv|DqzGlfBsdBp_DqlGheCe{UrsEagQzPw_Pr~HeyHyA_dMpqBwiJroEepB`{Cq}Ft_@g_MjxIc~@gGt\\_~@",
+     "route_km": 193.4,
+     "start": "2026-08-30T11:19:20",
+     "title": "Ipoh"
+    },
+    {
+     "country": "Malaysia",
+     "cover_id": "26872bffe294",
+     "custom_title": true,
+     "end": "2026-09-01T13:59:54",
+     "id": "s-26872bffe294",
+     "lat": 5.4033504500000005,
+     "lon": 100.27310693333334,
+     "notes": "Here in Georgetown we had some of the most amazing street food, including Michelin recognised somosas!",
+     "photo_ids": [
+      "26872bffe294",
+      "b71942698bb1",
+      "3627ee5c4911",
+      "9c695db02822",
+      "cd493ef86a33",
+      "4ccfcfda80da"
+     ],
+     "place": "Ayer Itam",
+     "route": "cmzZcvehR_tCkU}k@~m@quDl[c_AfpCm`Eb{AqbCxeIahArVjlAdaCwZb~CumFrbHojFpoDvB`aGa`BduG`n@bzEnBdjGifC~bHcoDtrAcdEvDsuDj{@ubN{k@yiD`s@w{@xdBsgGrf@gv@nhEitJhcI{c@|vBqnB~mCiyHheBi`BjvBa}Dg\\c_FdwCm~GreCctCn[agB~nA}yA~pC|jA~s@~NpcC}l@`fImzBWaLvw@ynBfVsj@hk@nRpkC",
+     "route_km": 162.3,
+     "start": "2026-09-01T10:54:27",
+     "title": "Penang"
+    },
+    {
+     "country": "Malaysia",
+     "cover_id": "9aa7289d207a",
+     "custom_title": true,
+     "end": "2026-09-06T13:57:38",
+     "id": "s-9aa7289d207a",
+     "lat": 6.363821533333333,
+     "lon": 99.73541204166666,
+     "notes": "This is where we spent most of our time in Malaysia - relaxing by the beach after a long time travelling in the camper. We went surfing, jet-skiing and had lots of great food & drink",
+     "photo_ids": [
+      "9aa7289d207a",
+      "9964a12ffb12",
+      "a1f2833ad247",
+      "50378903c0e6",
+      "080313e191f6",
+      "6f96767de7d7",
+      "cba8b62e2498",
+      "00aecde84915",
+      "8c03438b4427",
+      "020ec6fc081e",
+      "8863b20ca982",
+      "c378fa71455d"
+     ],
+     "place": "Kedah",
+     "route": "_c~_@ow_cRia@ksDhqHcsAbVosMkkMcbDqlIiK{oDcoCkxGd\\{eEihG}iGobEkoRiaAmxM`wDaiQfoBuhXrzJuvIteEs`@`~Cq_H~xA_}Wj}UokL`fE{sKvaAcIbjOv~Sd`a@tjAbqJieCfiDdp@hcIw_Ec`AkbAtiI}nAkHo^||AglA}c@",
+     "route_km": 219.0,
+     "start": "2026-09-02T19:49:19",
+     "title": "Langkawi"
+    },
+    {
+     "country": "Malaysia",
+     "cover_id": "6e33912b6e7d",
+     "custom_title": false,
+     "end": "2026-09-08T13:18:12",
+     "id": "s-6e33912b6e7d",
+     "lat": 2.9353361,
+     "lon": 101.6866306,
+     "notes": "",
+     "photo_ids": [
+      "6e33912b6e7d"
+     ],
+     "place": "Putrajaya",
+     "route": "i}ye@}sv_R|zD_o@j`A{hInbEt_Aep@icIheCgiDujAcqJw~Se`a@svCsfa@rdQgaQjjF}Oz{Ci}HbyJqLbgXrxF~`a@qzPnje@izH`eNtqAzoM|kMbkG_a@lsDzoCdwUh|BvvDewEhwf@a`O|`Q}sWdmNw~D~xMrl@`sPguCdfC{cH`g@mw^hrLaqKsEkkJp}QoeVzzNnYpa\\ymQjcWwpBl_Pq~Hvr_@kpBt`dAkhi@joRhdBtr^sdG~xTx{@j`PyuHhpUrm@xgA{}DjiJrq@bfB{mHbtHaXoi@ooB",
+     "route_km": 574.6,
+     "start": "2026-09-08T13:18:12",
+     "title": "Putrajaya"
+    },
+    {
+     "country": "Malaysia",
+     "cover_id": "f4d0c4f7c4f2",
+     "custom_title": false,
+     "end": "2026-09-09T20:19:51",
+     "id": "s-f4d0c4f7c4f2",
+     "lat": 3.153180290909091,
+     "lon": 101.69085403636363,
+     "notes": "Kuala Lumpur again, but on our way back. This time experienced some of the car culture in Malaysia",
+     "photo_ids": [
+      "f4d0c4f7c4f2",
+      "cc9ba53266ce",
+      "85bc4664f246",
+      "0451b8930433",
+      "9cc8a2d2837f",
+      "e477fa80c34e",
+      "4dfdb672cdd3",
+      "8e0382884fab",
+      "e8eb9e70bac8",
+      "0bf7fb31ce0c",
+      "17e3d4731986"
+     ],
+     "place": "Kuala Lumpur",
+     "route": "_f|PupskR|Kdc@hPa@yFvN~fAtMsh@b[_Y|`A}`Alh@eHlU{hAkH{{@w[ioAwjCw]kWuqK_Puf@gRwf@x@kf@fYywCwiAc}@k@{qDacBon@xn@u^ddAelAlM",
+     "route_km": 35.1,
+     "start": "2026-09-08T16:49:43",
+     "title": "Kuala Lumpur"
+    }
+   ],
+   "title": "Summer 2026 Travels",
+   "undated": false
+  }
+ ],
+ "unplaced_count": 0
+}
